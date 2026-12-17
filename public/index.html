@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>Kerala Corner – Online Store</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <div class="logo">Kerala<span>Corner</span></div>
+    <input id="q" class="search" type="search" placeholder="Search products…" aria-label="Search products">
+    <button class="btn ghost" id="ordersBtn">Orders</button>
+    <button class="btn icon" id="cartBtn">Cart <span class="badge" id="count">0</span></button>
+  </header>
+  <section class="hero">
+    <h1>Handpicked goods from God’s own country</h1>
+    <p>Spices, crafts and everyday essentials, delivered to your door.</p>
+  </section>
+  <main>
+    <div class="bar" id="cats"></div>
+    <div class="bar">
+      <span class="muted" id="result"></span>
+      <select id="sort" aria-label="Sort products">
+        <option value="">Featured</option><option value="lo">Price: low to high</option>
+        <option value="hi">Price: high to low</option><option value="rate">Top rated</option>
+      </select>
+    </div>
+    <div class="grid" id="grid"></div>
+  </main>
+
+  <div class="overlay" id="cartO"><div class="panel">
+    <div class="line nob"><h2 style="margin:0;flex:1">Your cart</h2><button class="btn ghost" data-close>Close</button></div>
+    <div id="cartBody"></div>
+  </div></div>
+  <div class="overlay modal" id="modalO"><div class="panel" id="modalBody"></div></div>
+  <div class="toast" id="toast"></div>
+  <script src="app.js"></script>
+</body>
+</html>
